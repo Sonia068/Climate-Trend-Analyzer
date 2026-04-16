@@ -1,0 +1,2 @@
+Date,Year,Month,Temperature_C,Temp_Zscore,Rainfall_mm,Rain_Zscore,Temp_Anomaly,Rain_Anomaly
+1961-09-01,1961,9,14.33,-0.13583413109317038,164.48,2.666763647205729,False,True
